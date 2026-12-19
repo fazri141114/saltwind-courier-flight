@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saltwind Courier — a kitewing flight over the Ember Coast</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #10131f; overflow: hidden; }
+  body { display: grid; place-items: center; font-family: Georgia, 'Times New Roman', serif; }
+  #stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  canvas#game { width: 100%; height: 100%; display: block; background: #87b7d9; cursor: crosshair; }
+  #fallback { position: absolute; inset: auto 12px 12px 12px; color: #fff7e6; font-size: 14px;
+    text-shadow: 0 1px 3px rgba(0,0,0,.7); pointer-events: none; }
+</style>
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Saltwind Courier flight game"></canvas>
+  <p id="fallback">Saltwind Courier needs JavaScript and a keyboard or mouse to fly.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
